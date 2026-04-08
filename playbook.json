@@ -1,0 +1,12 @@
+{
+  "name": "AI SaaS Playbook",
+  "repository": "Ajay-Playbooks",
+  "category": "ai-automation",
+  "type": "execution-playbook",
+  "tags": [
+    "playbook",
+    "workflow",
+    "execution",
+    "ai-automation"
+  ]
+}
